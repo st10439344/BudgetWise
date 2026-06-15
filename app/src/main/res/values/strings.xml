@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">BudgetWise</string>
+    <string name="welcome_user">Welcome, %1$s 💚</string>
+    <string name="budget_text">Budget: R%1$d</string>
+    <string name="spent_text">Spent: R%1$d</string>
+    <string name="remaining_text">Remaining: R%1$d</string>
+</resources>
